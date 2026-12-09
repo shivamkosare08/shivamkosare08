@@ -1,34 +1,38 @@
 <div align="center">
 
-# Hi, I'm Shivam
+<h1>Hi, I'm Shivam</h1>
 
-**Creative Builder • Developer • Problem Solver**
+<p><b>Creative Builder • Developer • Problem Solver</b></p>
 
-`HTML5` `CSS3` `JavaScript` `SQL` `Excel` `Git & GitHub`
+<p>HTML5 &nbsp;|&nbsp; CSS3 &nbsp;|&nbsp; JavaScript &nbsp;|&nbsp; SQL &nbsp;|&nbsp; Excel &nbsp;|&nbsp; Git &amp; GitHub</p>
 
 </div>
 
----
+<hr>
 
-## About Me
+<h2>About Me</h2>
 
-I build clean, practical, and interactive web projects—from browser mini-games and visual experiments to structured data and everyday tools.
+<p>I build clean, practical, and interactive web projects—from browser mini-games and visual experiments to structured data and everyday tools.</p>
 
-* **What I build:** Interactive mini-games, UI/visual experiments, and useful web utilities
-* **Workflow:** Turning ideas into working builds and iterating step by step
+<ul>
+  <li><b>What I build:</b> Interactive mini-games, UI/visual experiments, and useful web utilities</li>
+  <li><b>Workflow:</b> Turning ideas into working builds and iterating step by step</li>
+</ul>
 
----
+<hr>
 
-## Featured Projects
+<h2>Featured Projects</h2>
 
-| Project | Highlights | Links |
-| :--- | :--- | :--- |
-| **3D Stack Game** | Interactive 3D stacker game built with HTML, CSS & JavaScript | [Live Demo](https://shivamkosare08.github.io/3d-stack-game/) · [Code](https://github.com/shivamkosare08/3d-stack-game) |
-| **The Cube** | Interactive browser cube experiment | [Live Demo](https://shivamkosare08.github.io/the-cube/) · [Code](https://github.com/shivamkosare08/the-cube) |
-| **Clock** | Clean web clock built with HTML & web fundamentals | [Live Demo](https://shivamkosare08.github.io/clock/) · [Code](https://github.com/shivamkosare08/clock) |
+<ul>
+  <li><b>3D Stack Game:</b> Interactive 3D stacker game built with HTML, CSS &amp; JavaScript — <a href="https://shivamkosare08.github.io/3d-stack-game/">Live Demo</a> · <a href="https://github.com/shivamkosare08/3d-stack-game">Code</a></li>
+  <li><b>The Cube:</b> Interactive browser cube experiment — <a href="https://shivamkosare08.github.io/the-cube/">Live Demo</a> · <a href="https://github.com/shivamkosare08/the-cube">Code</a></li>
+  <li><b>Clock:</b> Clean web clock built with HTML &amp; web fundamentals — <a href="https://shivamkosare08.github.io/clock/">Live Demo</a> · <a href="https://github.com/shivamkosare08/clock">Code</a></li>
+</ul>
 
----
+<hr>
 
-## Connect
+<h2>Connect</h2>
 
-* **GitHub:** [github.com/shivamkosare08](https://github.com/shivamkosare08)
+<ul>
+  <li><b>GitHub:</b> <a href="https://github.com/shivamkosare08">github.com/shivamkosare08</a></li>
+</ul>
