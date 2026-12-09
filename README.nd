@@ -1,35 +1,26 @@
-Hi, I'm Shivam
-Creative Builder • Developer • Problem Solver
+# <div align="center"> <img src="YAHAN APNI HERO BANNER IMAGE KA RAW GITHUB URL DALEIN (e.g., https://raw.githubusercontent.com/shivamkosare08/shivamkosare08/main/hero-banner.png)" alt="Shivam Kosare Hero Banner" width="100%"> </div>
 
-HTML5  |  CSS3  |  JavaScript  |  SQL  |  Excel  |  Git & GitHub
+<br>
 
---------------------------------------------------
+# <div align="center"> <img src="YAHAN APNI ABOUT HEADER IMAGE KA URL DALEIN" alt="About Me" width="50%"> </div>
 
-About Me
-
+<div align="center">
 I build clean, practical, and interactive web projects—from browser mini-games and visual experiments to structured data and everyday tools.
+</div>
 
-- What I build: Interactive mini-games, UI/visual experiments, and useful web utilities
-- Workflow: Turning ideas into working builds and iterating step by step
+<br>
+<br>
 
---------------------------------------------------
+# <div align="center"> <img src="YAHAN APNI PROJECTS HEADER IMAGE KA URL DALEIN" alt="Featured Projects" width="50%"> </div>
 
-Featured Projects
+<br>
 
-- 3D Stack Game: Interactive 3D stacker game built with HTML, CSS & JavaScript
-  Live Demo: https://shivamkosare08.github.io/3d-stack-game/
-  Code: https://github.com/shivamkosare08/3d-stack-game
-
-- The Cube: Interactive browser cube experiment
-  Live Demo: https://shivamkosare08.github.io/the-cube/
-  Code: https://github.com/shivamkosare08/the-cube
-
-- Clock: Clean web clock built with HTML & web fundamentals
-  Live Demo: https://shivamkosare08.github.io/clock/
-  Code: https://github.com/shivamkosare08/clock
-
---------------------------------------------------
-
-Connect
-
-GitHub: https://github.com/shivamkosare08
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="YAHAN APNI 3D STACK GAME CARD IMAGE KA URL DALEIN" alt="3D Stack Game" width="100%"><br><a href="LIVE DEMO LINK">Live Demo</a> · <a href="CODE LINK">Code</a></td>
+    <td align="center" width="33%"><img src="YAHAN APNI THE CUBE CARD IMAGE KA URL DALEIN" alt="The Cube" width="100%"><br><a href="LIVE DEMO LINK">Live Demo</a> · <a href="CODE LINK">Code</a></td>
+    <td align="center" width="33%"><img src="YAHAN APNI CLOCK CARD IMAGE KA URL DALEIN" alt="Clock" width="100%"><br><a href="LIVE DEMO LINK">Live Demo</a> · <a href="CODE LINK">Code</a></td>
+  </tr>
+</table>
+</div>
